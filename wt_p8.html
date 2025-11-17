@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Website</title>
+
+  <!-- Bootstrap CSS -->
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+    rel="stylesheet"
+  >
+
+  <style>
+    .gallery-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .recruit-logo {
+      width: 120px;
+      height: 60px;
+      object-fit: contain;
+      background: white;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <img src="image/logo.1.png" width="300pxl">
+    <button 
+      class="navbar-toggler" 
+      type="button" 
+      data-bs-toggle="collapse" 
+      data-bs-target="#navbarNav"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div 
+      class="collapse navbar-collapse" 
+      id="navbarNav"
+    >
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+        <li class="nav-item"><a class="nav-link" href="#mission">Mission</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pso">PSO</a></li>
+        <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#recruiters">Recruiters</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO IMAGE -->
+<div class="container-fluid p-0">
+</div>
+
+<!-- VISION SECTION -->
+<section id="vision" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Vision</h2>
+    <p class="text-center fs-5">
+      To develop into a center of excellence producing highly skilled professionals 
+      with strong ethical values and social responsibility.
+    </p>
+  </div>
+</section>
+
+<!-- MISSION SECTION -->
+<section id="mission" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Mission</h2>
+
+    <ul class="list-group list-group-flush fs-5">
+      <li class="list-group-item">Providing quality education through innovative teaching methods.</li>
+      <li class="list-group-item">Promoting research, creativity, and leadership skills.</li>
+      <li class="list-group-item">Collaborating with industries to enhance employability.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PSO SECTION -->
+<section id="pso" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Program Specific Outcomes (PSO)</h2>
+
+    <div class="row">
+      <div class="col-md-6">
+        <div class="p-4 border rounded bg-light mb-3">
+          <h5>PSO 1</h5>
+          <p>Ability to apply domain knowledge to solve real-world technical problems.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="p-4 border rounded bg-light mb-3">
+          <h5>PSO 2</h5>
+          <p>Develop effective communication, teamwork, and project management skills.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES OFFERED -->
+<section id="courses" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Courses Offered</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow">
+          <div class="card-body text-center">
+            <h5 class="card-title">B.Tech – Computer Science</h5>
+            <p>4-year undergraduate engineering program.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow">
+          <div class="card-body text-center">
+            <h5 class="card-title">B.Tech – Electronics & Communication</h5>
+            <p>Focus on communication technologies & circuits.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow">
+          <div class="card-body text-center">
+            <h5 class="card-title">MBA – Business Administration</h5>
+            <p>2-year postgraduate management program.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- IMAGE GALLERY -->
+<section id="gallery" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Image Gallery</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4"><img src="image/mu.1.jpeg" class="gallery-img"></div>
+      <div class="col-md-4"><img src="image/mu.2.jpeg" class="gallery-img"></div>
+      <div class="col-md-4"><img src="image/mu.3.jpeg" class="gallery-img"></div>
+      <div class="col-md-4"><img src="image/mu.4.jpeg" class="gallery-img"></div>
+      <div class="col-md-4"><img src="image/mu.5.jpeg" class="gallery-img"></div>
+      <div class="col-md-4"><img src="image/mu.6.jpeg" class="gallery-img"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TOP RECRUITERS -->
+<section id="recruiters" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Top Recruiters</h2>
+
+    <div class="row text-center g-4">
+      <div class="col-6 col-md-2"><img class="recruit-logo" src="image/mu.9.png"></div>
+      <div class="col-6 col-md-2"><img class="recruit-logo" src="image/mu.10.png"></div>
+      <div class="col-6 col-md-2"><img class="recruit-logo" src="image/mu.11.png"></div>
+      <div class="col-6 col-md-2"><img class="recruit-logo" src="image/mu.12.png"></div>
+      <div class="col-6 col-md-2"><img class="recruit-logo" src="image/mu.13.jpeg"></div>
+      <div class="col-6 col-md-2"><img class="recruit-logo" src="image/mu.14.jpeg"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-primary text-white text-center py-3">
+  © 2025 My College. All Rights Reserved.
+</footer>
+
+<!-- Bootstrap JS -->
+<script 
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>
